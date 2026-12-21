@@ -333,3 +333,32 @@ For a typical queue with front and rear tracking:
 - `pop()` removes but does not return the front value.
 - Check for emptiness before accessing the front or back.
 - Queues are especially useful for BFS, scheduling, and buffering.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#include<iostream>
+
+using namespace std;
+
+int main(){
+
+    
+}
